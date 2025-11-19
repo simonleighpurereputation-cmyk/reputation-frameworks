@@ -37,6 +37,14 @@
 - **Process Improvement:** Update protocols
 - **Relationship Building:** Rebuild trust
 
+## 📚 Comprehensive Documentation
+
+**Explore our detailed wiki for complete implementation guides:**
+- [Digital Reputation Wiki Home](https://github.com/simonleighpurereputation-cmyk/digital-reputation-insights/wiki)
+- [Getting Started with Reputation Monitoring](https://github.com/simonleighpurereputation-cmyk/digital-reputation-insights/wiki/Getting-Started-with-Reputation-Monitoring)
+- [Essential Tools Checklist](https://github.com/simonleighpurereputation-cmyk/digital-reputation-insights/wiki/Essential-Tools-Checklist)
+- [Basic Risk Assessment Framework](https://github.com/simonleighpurereputation-cmyk/digital-reputation-insights/wiki/Basic-Risk-Assessment)
+
 ## Implementation Guides
 
 ### For Small Businesses
@@ -77,17 +85,19 @@
 
 **Simon Leigh** is the Director of **Pure Reputation UK**, specializing in helping businesses build defensible digital reputations through strategic frameworks and technical understanding.
 
-## Connect & Resources
+## 🔗 Connect & Resources
 
 - **Company Website:** [Pure Reputation UK](https://www.purereputation.co.uk)
 - **Professional Profile:** [LinkedIn]([https://uk.linkedin.com/in/simon-leigh-md])
 - **Other GitHub Repositories:**
   - [Digital Reputation Insights](https://github.com/simonleighpurereputation-cmyk/digital-reputation-insights)
   - [Pure Reputation Resources](https://github.com/simonleighpurereputation-cmyk/purereputation-resources)
+  - [Simon Leigh's Profile](https://github.com/simonleighpurereputation-cmyk)
 
 ## Contributing
 
 This framework is continuously evolving. Suggestions and improvements are welcome through issues or pull requests.
 
 ---
+
 *Maintained by Simon Leigh - Digital Reputation Expert & Director of Pure Reputation UK*
