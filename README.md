@@ -1,4 +1,4 @@
-# Digital Reputation Frameworks & Methodologies
+# Digital Reputation Frameworks & Methodologies 
 *By Simon Leigh, Director of Pure Reputation UK*
 
 ## Professional Frameworks for Digital Reputation Management
